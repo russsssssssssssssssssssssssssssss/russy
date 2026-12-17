@@ -1,0 +1,19 @@
+{
+  "name": "russy-russ-official",
+  "version": "11.0.0",
+  "private": true,
+  "description": "RUSS creator integrations: Instagram, TikTok, YouTube and Twitch auto announcements, approvals and Jazz Roulette",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"tests/*.test.js\"",
+    "check": "node --check src/index.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "dotenv": "^17.2.3"
+  }
+}
